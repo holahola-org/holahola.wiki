@@ -1,4 +1,4 @@
-# Setting up your development environment (Backend):
+# Backend:
 
 ### Database
 
@@ -40,7 +40,7 @@
 \* - It may be necessary to run any `python ..` commands as `python3 ..` depending on
 how you have python installed and setup in your environment variables
 
-### Frontend: Angular / Nx Workspace
+# Frontend: Angular / Nx Workspace
 
 1. Run 'git submodule update --init --recursive'
 2. Run 'npm install'
