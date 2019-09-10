@@ -30,7 +30,7 @@
      - Windows: (hacky, but necessary for some reason)
        - [download the binary for mysqlclient](https://www.lfd.uci.edu/~gohlke/pythonlibs/#mysqlclient)
          - download "mysqlclient-1.4.4-cp37-cp37m-win32.whl"
-       - navigate to where you installed it and run :`pip install mysqlclient-1.4.4-cp37-cp37m-win32.whl`
+       - from holahola/apps/backend, run :`pip install [path-to-download-location]/mysqlclient-1.4.4-cp37-cp37m-win32.whl`
 
 5. Initialize the data by running `python manage.py migrate`\*
 
