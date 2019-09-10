@@ -45,5 +45,5 @@ how you have python installed and setup in your environment variables
 1. Run 'git submodule update --init --recursive'
 2. Run 'npm install'
 3. Run 'ng serve'
- If you into 'ng not found' error: C:\Users\fourp\AppData\Roaming\npm\node_modules\@angular\cli\bin
+   - If you into 'ng not found' error, add the following to your PATH: `C:\Users\<user-name>\AppData\Roaming\npm\node_modules\@angular\cli\bin`
 4. Navigate to 'localhost:4200'
