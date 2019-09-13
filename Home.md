@@ -1,1 +1,1 @@
-Welcome to the holahola wiki!
+[Setting up the Development Environment](https://github.com/holahola-org/holahola/wiki/Setting-up-the-Development-Environment)
