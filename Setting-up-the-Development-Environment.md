@@ -1,7 +1,7 @@
 # Backend:
 
 ### Database
-
+ - Windows
 1. Install MySQL:
    PInstall the [MySQL Installer](https://dev.mysql.com/downloads/installer/),
    which will install everything you need to run MySQL on your machine
@@ -11,6 +11,8 @@
 
 3. Create database 'holahola'
 
+- Mac
+ Install via the [command line and homebrew following step 3 here](https://tableplus.com/blog/2018/11/how-to-download-mysql-mac.html)
 
 
 ### API: Python/Django
