@@ -3,11 +3,11 @@
 ### Database
 
 1. Install MySQL:
-   Preferably, install [MySQL Workbench](https://dev.mysql.com/downloads/workbench/),
-   this is a GUI that will make it easier to interact with the database.
+   PInstall the [MySQL Installer](https://dev.mysql.com/downloads/installer/),
+   which will install everything you need to run MySQL on your machine
    MySQL can also be installed and interacted with via the command line.
 
-2. Set up user 'root' with blank password ( password: '' )
+2. In MySQL Workbench: Set up user 'root' with blank password ( password: '' )
 
 3. Create database 'holahola'
 
